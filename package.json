@@ -1,0 +1,11 @@
+{
+  "name": "bicycle-shop",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "server": "nodemon index.js"
+  },
+  "author": "Md.Robiul Islam",
+  "license": "ISC",
+  "description": ""
+}
